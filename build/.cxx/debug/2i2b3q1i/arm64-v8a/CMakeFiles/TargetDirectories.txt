@@ -1,0 +1,2 @@
+C:/Users/Aditya/AndroidStudioProjects/mausam/build/.cxx/debug/2i2b3q1i/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Aditya/AndroidStudioProjects/mausam/build/.cxx/debug/2i2b3q1i/arm64-v8a/CMakeFiles/rebuild_cache.dir
